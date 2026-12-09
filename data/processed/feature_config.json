@@ -1,0 +1,30 @@
+{
+  "target": "Churn",
+  "num_cols": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_services",
+    "avg_monthly_spend",
+    "charge_increase"
+  ],
+  "cat_cols": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "random_state": 42
+}
