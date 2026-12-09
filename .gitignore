@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated model files (recreated by running the notebooks)
+models/
+
+# macOS
+.DS_Store
