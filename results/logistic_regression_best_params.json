@@ -1,5 +1,5 @@
 {
   "C": 100.0,
   "class_weight": null,
-  "penalty": "l2"
+  "penalty": "l1"
 }
